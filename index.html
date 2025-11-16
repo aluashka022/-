@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Цветочный магазин - Главная</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --pink: #ffc0cb;
+            --white: #ffffff;
+            --coral: #ff7f50;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding-top: 76px;
+        }
+
+        .text-coral{color:var(--coral)!important;}
+        .bg-coral{background-color:var(--coral)!important;}
+
+        html { scroll-behavior: smooth; }
+
+        .hero-section {
+            height: 100vh;
+            background: linear-gradient(135deg, var(--pink), var(--coral));
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-overlay {
+            position:absolute; top:0; left:0; right:0; bottom:0;
+            background: rgba(0,0,0,0.4);
+        }
+
+        .product-img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            border-radius: 10px 10px 0 0;
+        }
+
+        .about-img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+        .team-photo {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top shadow-sm bg-white">
+    <div class="container">
+        <a class="navbar-brand fw-bold text-coral" href="#">
+            <i class="bi bi-flower1 me-2"></i>Цветочный магазин
+        </a>
+
+        <button class="navbar-toggler border-0" data-bs-toggle="collapse" data-bs-target="#nav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav ms-auto">
+                <li><a class="nav-link active" href="#home">Главная</a></li>
+                <li><a class="nav-link" href="#about">О компании</a></li>
+                <li><a class="nav-link" href="#products">Товары</a></li>
+                <li><a class="nav-link" href="#team">Команда</a></li>
+                <li><a class="nav-link" href="#contact">Контакты</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" 
+    class="hero-section d-flex align-items-center"
+    style="background-image: url(https://kartinki.pics/pics/uploads/posts/2022-08/1660887181_5-kartinkin-net-p-zadnii-fon-tsveti-krasivo-6.jpg); background-size: cover; background-position: center; background-repeat: no-repeat;">
+
+    <div class="hero-overlay"></div>
+
+    <div class="container text-center text-white position-relative">
+        <h1 class="display-4 fw-bold">Добро пожаловать!</h1>
+        <p class="lead">Самые красивые букеты — у нас 💐</p>
+        <a href="#products" class="btn btn-light btn-lg rounded-pill px-5">Посмотреть товары</a>
+    </div>
+</section>
+
+
+<!-- ABOUT -->
+<section id="about" class="py-5 bg-light">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+                <h2 class="display-5 fw-bold text-coral">О компании</h2>
+                <p class="lead text-muted">
+                    Мы создаем уникальные букеты с 2015 года.
+                </p>
+            </div>
+
+            <div class="col-lg-6">
+                <!-- PHOTO HERE -->
+                <img src="./c2ce113d-2e3e-496b-b882-8582e191c25c.jpg" class="about-img" alt="">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="py-5">
+    <div class="container text-center">
+        <h2 class="display-5 fw-bold text-coral">Наши товары</h2>
+
+        <div class="row g-4 mt-4">
+
+            <div class="col-md-4">
+                <div class="card product-card border-0 shadow-sm">
+                    <!-- PRODUCT PHOTO -->
+                    <img src="./35856c41-9069-474a-b36f-257fda3872a7.jpg" class="product-img" alt="">
+                    <div class="card-body">
+                        <h5 class="text-coral">Букет из роз</h5>
+                        <p class="text-muted">Красивые свежие розы различных оттенков.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card product-card border-0 shadow-sm">
+                    <img src="./2c870d79-222c-4b30-a1b8-9e203a28464a.jpg" class="product-img" alt="">
+                    <div class="card-body">
+                        <h5 class="text-coral">Весенняя композиция</h5>
+                        <p class="text-muted">Идеально для подарка.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card product-card border-0 shadow-sm">
+                    <img src="./15497ad9-5530-4189-9c23-8025d362d6f7.jpg" class="product-img" alt="">
+                    <div class="card-body">
+                        <h5 class="text-coral">Цветы на праздник</h5>
+                        <p class="text-muted">Яркий букет для событий.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- TEAM -->
+<section id="team" class="py-5 bg-light">
+    <div class="container text-center">
+        <h2 class="display-5 fw-bold text-coral">Команда</h2>
+
+        <div class="row g-4 mt-4">
+
+            <div class="col-md-4">
+                <img src="./388fd0b7-a9c4-4fab-9d72-8d8ebd3e57b2.jpg" class="team-photo" alt="">
+                <h5 class="text-coral mt-3">Анна</h5>
+                <p class="text-muted">Флорист</p>
+            </div>
+
+            <div class="col-md-4">
+                <img src="./873ebec2-201c-4606-b760-9947a90f60bf.jpg" class="team-photo" alt="">
+                <h5 class="text-coral mt-3">Мария</h5>
+                <p class="text-muted">Дизайнер</p>
+            </div>
+
+            <div class="col-md-4">
+                <img src="./4561c9f9-129d-45dc-881a-e639613818da.jpg" class="team-photo" alt="">
+                <h5 class="text-coral mt-3">Алуа</h5>
+                <p class="text-muted">Основатель</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-5">
+    <div class="container">
+        <h2 class="display-5 fw-bold text-coral text-center">Контакты</h2>
+
+        <form class="contact-form mt-4">
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <label>Имя</label>
+                    <input class="form-control">
+                </div>
+                <div class="col-md-6">
+                    <label>Email</label>
+                    <input class="form-control">
+                </div>
+                <div class="col-12">
+                    <label>Сообщение</label>
+                    <textarea class="form-control" rows="5"></textarea>
+                </div>
+                <div class="col-12 text-center">
+                    <button class="btn btn-primary btn-lg rounded-pill px-5">Отправить</button>
+                </div>
+            </div>
+        </form>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-coral text-white py-4">
+    <div class="container text-center">
+        © 2025 Цветочный магазин
+    </div>
+</footer>
+
+</body>
+</html>
